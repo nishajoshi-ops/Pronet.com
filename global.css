@@ -1,0 +1,152 @@
+
+:root {
+	/* color variables */
+	--grey-scale-50: #edeeef;
+	--grey-scale-text-negative: var(--grey-scale-50);
+	--white-1000: #fff;
+	--background-default-default: var(--white-1000);
+	--gray-300: #d9d9d9;
+	--border-default-default: var(--gray-300);
+	--gray-900: #1e1e1e;
+	--text-default-default: var(--gray-900);
+	--gray-500: #757575;
+	--text-default-secondary: var(--gray-500);
+	--gray-400: #b3b3b3;
+	--text-default-tertiary: var(--gray-400);
+	--nevyblue50: #ebedff;
+	--primary-surface-subtle: var(--nevyblue50);
+	--blue-greyscale-50: #f6f6f8;
+	--subtle: var(--blue-greyscale-50);
+
+	/* number variables */
+	--radius-200: 8px;
+	--space-600: 24px;
+	--stroke-border: 1px;
+	--space-400: 16px;
+	--space-200: 8px;
+	--number-scale-2-s-m: 12px;
+	--space-100: 4px;
+	--space-300: 12px;
+	--radius-full: 9999px;
+	--icon-large: 40px;
+
+	/* responsive margins / paddings */
+	--margin-sm: 16px;
+	--margin-md: 32px;
+}
+
+* {
+	--min-screen-size: 430;
+	--max-screen-size: 1440;
+	--interpolate-diff: calc(var(--max-font-size) - var(--min-font-size));
+	--interpolate: clamp(calc(var(--min-font-size) * 1px), calc((var(--min-font-size) * 1px) + var(--interpolate-diff) * ((100vw - calc(var(--min-screen-size) * 1px)) / (var(--max-screen-size) - var(--min-screen-size)))), calc(var(--max-font-size) * 1px));
+}
+
+html {
+	height: 100%;
+	font-size: 16px;
+}
+
+
+
+/* text utility classes */
+
+.body-bold {
+	color: var(--grey-scale-text-negative);
+	font-size: 16px;
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 700;
+	line-height: 1.5;
+	letter-spacing: 0px;
+}
+
+.body-regular-a {
+	color: var(--subtle);
+	font-size: 16px;
+	font-family: 'Noto Sans';
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+
+.body-base {
+	--min-font-size: 15; --max-font-size: 16; font-size: var(--interpolate);
+	font-family: 'Inter';
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1.4;
+	letter-spacing: 0px;
+}
+
+.subtitle {
+	--min-font-size: 20; --max-font-size: 32; font-size: var(--interpolate);
+	font-family: 'Poppins';
+	font-weight: 700;
+	line-height: 1.5;
+	letter-spacing: 0.1px;
+}
+
+.text {
+	font-style: normal;
+	letter-spacing: -0.09px;
+}
+
+.bold {
+	font-family: 'Poppins';
+	font-weight: 700;
+}
+
+.sub-text2 {
+	font-family: 'Noto Sans';
+	font-weight: 400;
+}
+
+.body-regular {
+	color: var(--subtle);
+	--min-font-size: 15; --max-font-size: 16; font-size: var(--interpolate);
+	font-family: 'Noto Sans';
+	font-weight: 400;
+	letter-spacing: 0px;
+}
+
+.footnote-bold {
+	color: var(--subtle);
+	font-size: 11px;
+	font-family: 'Noto Sans';
+	font-weight: 600;
+	letter-spacing: 0px;
+}
+
+.sub-text {
+	font-weight: 400;
+}
+
+
+
+/* ui objects utility classes */
+
+.btn-blue {
+	width: 90%;
+	display: flex;
+	background-color: #2b6cb0;
+	padding: 23px 16px;
+	border-radius: 5px;
+}
+
+
+
+/* button hover utility classes */
+
+.hover-bright:hover {
+	filter: brightness(1.2);
+}
+
+.hover-zoom:hover {
+	scale: 1.05;
+}
+
+.hover-dark:hover {
+	filter: brightness(0.85);
+}
